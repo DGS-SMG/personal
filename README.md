@@ -9,7 +9,7 @@ Distributed systems reliability
 Low-latency processing pipelines
 Production-grade TypeScript architectures
 
-Have works on:
+Have worked on:
 
 Architect distributed, event-driven systems
 Design and implement GraphQL and REST APIs
