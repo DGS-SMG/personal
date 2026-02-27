@@ -27,7 +27,7 @@ Event-driven architecture
 Idempotent job processing
 Data modeling and performance optimization
 Fault-tolerant system design
-Microservie infrastructure
+Microservice infrastructure
 
 
 Cloud and Infrastructure:
